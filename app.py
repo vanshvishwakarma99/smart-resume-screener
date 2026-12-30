@@ -9,8 +9,10 @@ from screener.ranker import DEFAULT_WEIGHTS, load_model, rank
 from screener.skills import SKILLS, extract_skills
 
 DATA = Path(__file__).parent / "data"
+ICON = str(Path(__file__).parent / "assets" / "icon.png")
 
-st.set_page_config(page_title="Resume Screener", page_icon="📄", layout="wide")
+st.set_page_config(page_title="Resume Screener", page_icon=ICON, layout="wide")
+st.logo(ICON, size="large")
 
 
 @st.cache_resource(show_spinner="Loading language model (first run only)...")
