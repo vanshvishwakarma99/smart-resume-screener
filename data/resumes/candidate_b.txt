@@ -1,0 +1,4 @@
+Candidate B - fictional
+Skills: Python, Pandas, NumPy, scikit-learn, SQL, Git
+Built a spam detector using natural language processing and TF-IDF features.
+Cleaned sales data with Pandas and created dashboards from SQL queries.

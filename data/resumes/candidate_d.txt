@@ -1,0 +1,4 @@
+Candidate D - fictional
+Skills: JavaScript, React, Node.js, MongoDB
+Built responsive web pages and a chat application with React.
+Designed reusable interface components for a college website.

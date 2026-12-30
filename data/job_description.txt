@@ -1,0 +1,6 @@
+Junior Machine Learning Engineer
+We are looking for an engineer to build NLP features and serve them in production.
+Strong Python programming and SQL are required.
+Experience with NLP, TF-IDF and Sentence Transformers for text similarity.
+Build and deploy REST APIs using FastAPI.
+Familiarity with scikit-learn, Git and Docker is a plus.

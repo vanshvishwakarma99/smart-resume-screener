@@ -1,0 +1,4 @@
+Candidate C - fictional
+Skills: Java, Spring Boot, SQL, Docker, Git
+Developed REST APIs for an order management system with Spring Boot.
+Tuned slow database queries and added integration tests.

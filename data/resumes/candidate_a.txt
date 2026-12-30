@@ -1,0 +1,5 @@
+Candidate A - fictional
+Skills: Python, SQL, NLP, TF-IDF, Sentence Transformers, FastAPI, scikit-learn, Git, Docker
+Built a semantic search engine with Sentence Transformers and served it through a FastAPI REST API.
+Trained a TF-IDF and logistic regression classifier for support tickets.
+Stored results in PostgreSQL and wrote SQL reports.
